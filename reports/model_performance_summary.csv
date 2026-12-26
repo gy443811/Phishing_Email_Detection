@@ -1,0 +1,4 @@
+,Accuracy,Precision,Recall,F1-Score
+Logistic Regression,98.24%,98.10%,98.52%,98.31%
+Naive Bayes,96.19%,97.74%,94.87%,96.29%
+Random Forest,98.60%,98.68%,98.62%,98.65%
